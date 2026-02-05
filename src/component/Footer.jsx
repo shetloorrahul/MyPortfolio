@@ -1,10 +1,13 @@
 import React from "react";
+import { Link } from "react-router-dom";
+
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 function Footer() {
   return (
     <footer className="bg-black text-white py-8">
-      <div className="container mx-auto px-8 md:px-16 lg:px-24">
+      <div className="max-w-7xl mx-auto px-4">
+
         
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           
@@ -18,10 +21,10 @@ function Footer() {
 
           {/* Center - Links */}
           <div className="flex space-x-6">
-            <a href="/" className="hover:text-green-400">Home</a>
-            <a href="About" className="hover:text-green-400">About</a>
-            <a href="Projects" className="hover:text-green-400">Projects</a>
-            <a href="Contact" className="hover:text-green-400">Contact</a>
+            <Link to="/" className="hover:text-green-400">Home</Link>
+            <Link to="About" className="hover:text-green-400">About</Link>
+            <Link to="Projects" className="hover:text-green-400">Projects</Link>
+            <Link to="Contact" className="hover:text-green-400">Contact</Link>
           </div>
 
           {/* Right - Social */}

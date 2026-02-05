@@ -4,10 +4,10 @@ import HeroImage from '../assets/Rahul.jpg'
 
 function Hero() {
   return (
-    <div className='bg-black text-white text-center py-16' id='Hero'>
+    <div className='bg-black text-white text-center py-24 md:py-32' id='Hero'>
       <img
         src={HeroImage}
-        alt="Rahul Shetloor"
+        alt="Rahul Shetloor" loading="eager"
         className='mx-auto mb-8 w-48 h-48 rounded-full object-cover
         transform transition-transform duration-300 hover:scale-105'
       />
